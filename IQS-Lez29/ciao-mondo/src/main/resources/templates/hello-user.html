@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en", xmlns:th="http://www.tymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Pagina dei saluti</title>
+</head>
+<body>
+  <h1 th:text="${message}"></h1>
+  <h2>Saluti da parte di <span style="color:red", th:text="${from}"></span></h2>
+  <p th:if="${userAgent != null}">Vedo che stai utilizzando il browser
+  <strong th:text="${userAgent}"></strong>
+  </p>
+</body>
+</html>

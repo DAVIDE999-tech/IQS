@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="en", xmlns:th="http://www.tymeleaf.org" >
+<head>
+    <meta charset="UTF-8">
+    <title>Pagina di saluto</title>
+</head>
+<body>
+    <h1 th:text="${message}"></h1> <!-- recupera dinamicamente il valore dell'attributo message-->
+    <h2>Saluti da parte di <span style="color:red", th:text="${from}"></span></h2>
+</body>
+</html>
